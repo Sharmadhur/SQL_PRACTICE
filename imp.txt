@@ -1,0 +1,1 @@
+If you close this tab and come back tomorrow, MySQL might be "asleep." If you get a "Connection Error," just run sudo service mysql start in the terminal again to wake it up.
